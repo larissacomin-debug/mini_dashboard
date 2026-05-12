@@ -9,21 +9,26 @@ O sistema foi desenvolvido com base no contexto de uma academia de ginástica, c
 A aplicação permite acompanhar tanto informações individuais quanto indicadores gerais da academia, como a média de frequência.
 
 ***Funcionalidades***
+
 Dashboard com indicadores atualizados automaticamente, permitindo uma visão geral dos dados.
 Listagem de alunos com informações detalhadas.
 Sistema de busca por nome e filtro por modalidade (musculação, yoga, crossfit, entre outras).
 Cadastro de novos alunos por meio de formulário funcional.
 Armazenamento dos dados no navegador utilizando LocalStorage, evitando a perda de informações ao recarregar a página.
-Tecnologias Utilizadas
-HTML
+
+***Tecnologias Utilizadas***
+
+# HTML
 Estrutura semântica para melhor organização do conteúdo.
 Separação do sistema em abas (dashboard, listagem e cadastro).
 Formulários com validação e integração com o JavaScript.
-CSS
+
+# CSS
 Layout com barra lateral inspirado em sistemas administrativos.
 Uso de paleta de cores em tons de azul com modo escuro.
 Responsividade utilizando Flexbox e Grid, permitindo uso em diferentes dispositivos.
-JavaScript
+
+# JavaScript
 Utilização de array de objetos para armazenar os dados dos alunos.
 Renderização dinâmica dos elementos na tela sem necessidade de recarregar a página.
 Cálculo automático de indicadores, como média de frequência e tempo de matrícula.
@@ -33,7 +38,7 @@ Estrutura do Projeto
 
 O projeto está organizado nos seguintes arquivos:
 
-index.html
-style.css
-script.js
-README.md
+- index.html
+- style.css
+- script.js
+- README.md
