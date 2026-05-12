@@ -1,4 +1,4 @@
-***Dashboard de Gestão - Academia de Ginástica***
+# Dashboard de Gestão - Academia de Ginástica
 
 Este projeto consiste no desenvolvimento de um dashboard interativo voltado para o gerenciamento de alunos de uma academia. 
 A proposta é permitir o controle de informações como modalidades praticadas, frequência semanal e tempo de matrícula, tudo em uma interface simples, organizada e funcional.
